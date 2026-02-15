@@ -13,6 +13,8 @@ PDF 문서에서 순수 텍스트를 추출하는 클라이언트 사이드 도�
 - codex (chatgpt 5.3 codex-xhigh)
 - opencode (kimi-k2.5) 
 
+ui 참고 : [chunk-translator](https://github.com/winterjung/chunk-translator)
+
 ## 개요
 
 Text Extractor는 PDF 파일을 업로드하여 원하는 페이지 범위의 텍스트를 평문으로 변환합니다. 모든 처리는 브라우저 내에서 이루어지며, 파일은 서버로 전송되지 않습니다.
